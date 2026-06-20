@@ -1,0 +1,11 @@
+*.bak
+*.bak.*
+test-*
+*test*.json
+.DS_Store
+*.swp
+*~
+*.tmp
+__pycache__/
+*.pyc
+node_modules/
